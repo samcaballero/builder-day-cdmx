@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Builder Day CDMX — Escanea y únete</title>
+    <meta name="description" content="Un proyecto en vivo para la sala del Supabase Builder Day CDMX: escanea el QR y tu celular se vuelve parte de la pantalla." />
+    <meta property="og:title" content="Builder Day CDMX — Escanea y únete" />
+    <meta property="og:description" content="Escanea el QR y tu celular se vuelve parte de la pantalla, en vivo con Supabase Realtime." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0b0b12" />
+  </head>
+  <body class="screen">
+    <canvas id="art"></canvas>
+    <main class="hud">
+      <section class="brand">
+        <h1 id="title">Builder Day CDMX</h1>
+        <p id="tagline">Escanea el QR: tu celular entra a la pantalla en vivo.</p>
+        <p class="stat"><span id="count">0</span> personas conectadas</p>
+      </section>
+      <aside class="qr-card">
+        <canvas id="qr"></canvas>
+        <p class="cta">Escanea y únete</p>
+        <p class="url" id="joinUrl"></p>
+      </aside>
+    </main>
+    <script type="module" src="/src/screen.ts"></script>
+  </body>
+</html>
