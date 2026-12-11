@@ -3,16 +3,24 @@ html, body { height: 100%; background: #0b0b12; color: #f4f1ea; font-family: ui-
 
 /* ---------- Pantalla grande ---------- */
 .screen #art { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
-.hud { position: fixed; inset: 0; display: flex; justify-content: space-between; align-items: flex-end; padding: 4vh 4vw; pointer-events: none; }
-.brand h1 { font-size: clamp(40px, 7vw, 120px); font-weight: 900; letter-spacing: -0.03em; line-height: 0.9; text-shadow: 0 4px 40px rgba(0,0,0,.6); }
-.brand p { font-size: clamp(16px, 1.8vw, 30px); margin-top: 1.2vh; max-width: 40ch; opacity: .92; text-shadow: 0 2px 20px rgba(0,0,0,.7); }
-.brand .stat { font-weight: 700; color: #3ecf8e; }
-.qr-card { background: rgba(255,255,255,.96); color: #0b0b12; border-radius: 24px; padding: 18px 18px 14px; text-align: center; box-shadow: 0 20px 80px rgba(0,0,0,.5); }
-.qr-card #qr { width: min(26vh, 280px) !important; height: min(26vh, 280px) !important; display: block; }
-.qr-card .cta { font-weight: 900; font-size: clamp(16px, 1.6vw, 26px); margin-top: 8px; }
-.qr-card .url { font-size: 12px; opacity: .6; margin-top: 2px; }
+.hud { position: fixed; inset: 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 4vw; padding: 5vh 4vw; pointer-events: none; background: linear-gradient(to top, rgba(11,11,18,.82), rgba(11,11,18,0) 45%); }
+.brand .kicker { font-size: clamp(12px, 1.1vw, 18px); letter-spacing: .18em; text-transform: uppercase; color: #3ecf8e; font-weight: 700; }
+.brand h1 { font-size: clamp(44px, 7.5vw, 140px); font-weight: 900; letter-spacing: -0.035em; line-height: 0.88; margin-top: 1vh; text-shadow: 0 4px 40px rgba(0,0,0,.6); }
+.brand .tagline { font-size: clamp(16px, 1.7vw, 30px); margin-top: 2vh; max-width: 34ch; opacity: .94; text-shadow: 0 2px 20px rgba(0,0,0,.8); }
+.brand .stat { font-size: clamp(14px, 1.4vw, 24px); margin-top: 1.6vh; font-weight: 600; display: flex; align-items: center; gap: .5em; }
+.brand .stat b { color: #3ecf8e; font-variant-numeric: tabular-nums; }
+.pulse { width: .7em; height: .7em; border-radius: 50%; background: #3ecf8e; box-shadow: 0 0 0 0 rgba(62,207,142,.7); animation: pulse 1.6s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 .8em rgba(62,207,142,0); } 100% { box-shadow: 0 0 0 0 rgba(62,207,142,0); } }
+.qr-card { flex: none; background: #fff; color: #0b0b12; border-radius: 24px; padding: 18px 18px 14px; text-align: center; box-shadow: 0 20px 80px rgba(0,0,0,.55); }
+.qr-card #qr { width: min(32vh, 320px) !important; height: min(32vh, 320px) !important; display: block; }
+.qr-card .cta { font-weight: 900; font-size: clamp(18px, 1.8vw, 30px); margin-top: 8px; }
+.qr-card .url { font-size: 13px; opacity: .6; margin-top: 2px; }
 
 /* ---------- Celular ---------- */
-.join-main { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center; }
-.join-main h1 { font-size: 36px; font-weight: 900; }
-.pad { width: 100%; flex: 1; max-height: 70vh; border-radius: 24px; background: radial-gradient(circle at 30% 30%, #3ecf8e33, transparent 60%), #15151f; touch-action: none; }
+.join #pad { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; touch-action: none; }
+.join .me { position: fixed; top: max(14px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 8px 14px; border-radius: 999px; background: rgba(21,21,31,.85); font-size: 15px; pointer-events: none; white-space: nowrap; }
+.join .me .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--me, #3ecf8e); box-shadow: 0 0 12px var(--me, #3ecf8e); margin-right: 6px; }
+.join .me b { color: var(--me, #3ecf8e); }
+.join .hint { position: fixed; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; font-size: 30px; font-weight: 900; pointer-events: none; transition: opacity .6s; color: var(--me, #3ecf8e); }
+.join .hint small { display: block; font-size: 15px; font-weight: 500; color: #f4f1ea; opacity: .8; margin-top: 6px; }
+.join.painting .hint { opacity: 0; }

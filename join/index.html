@@ -3,16 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
-    <title>Únete — Builder Day CDMX</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Pinta — La sala es el lienzo</title>
+    <meta name="description" content="Tu dedo es un pincel: lo que pintes aparece en el mural proyectado de la sala." />
     <meta name="theme-color" content="#0b0b12" />
   </head>
   <body class="join">
-    <main class="join-main">
-      <h1>¡Estás dentro!</h1>
-      <p id="status">Conectando…</p>
-      <div id="pad" class="pad"></div>
-    </main>
+    <canvas id="pad"></canvas>
+    <div class="me"><span class="dot"></span><b id="count">1</b>&nbsp;pintando ahora</div>
+    <p class="hint">Pinta con el dedo<br /><small>tu trazo aparece en la pantalla grande</small></p>
     <script type="module" src="/src/join.ts"></script>
   </body>
 </html>
