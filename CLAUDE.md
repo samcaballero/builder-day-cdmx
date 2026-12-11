@@ -17,7 +17,7 @@ Cierre: 20:32 · Envío ideal 20:05–20:10 (nunca después de 20:25). Reenviar 
 ## Compuertas antes de enviar
 - `npm run build` exit 0 · URL pública 200 · `/` se anima sola y se explica sin scroll
 - `get_advisors` security sin críticos · RLS en todas las tablas
-- `git grep -n -i -E "service_role|sb_secret"` vacío
+- grep de llaves privilegiadas (ver PROGRESO) vacío
 - ≥6 commits de hoy · feature probada escritorio + celular
 
 ## Continuidad
