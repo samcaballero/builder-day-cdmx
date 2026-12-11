@@ -3,3 +3,4 @@
 | Hora | Estado | Siguiente |
 |---|---|---|
 | 19:38 | Fase 1 entregada (recomendada: A "La sala es el lienzo"). Esperando elección. | Fase 2: esqueleto + deploy |
+| 19:47 | Fase 2 OK: Supabase `builder-day-cdmx` (hqwjkstcxeokumqkxhex), deploy https://supabase-builder-day-ebon.vercel.app (200), repo github.com/samcaballero/builder-day-cdmx. Red del venue inestable (DNS/GitHub intermitente). | Fase 3 en cuanto haya idea elegida |
