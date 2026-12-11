@@ -24,3 +24,4 @@ html, body { height: 100%; background: #0b0b12; color: #f4f1ea; font-family: ui-
 .join .hint { position: fixed; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; font-size: 30px; font-weight: 900; pointer-events: none; transition: opacity .6s; color: var(--me, #3ecf8e); }
 .join .hint small { display: block; font-size: 15px; font-weight: 500; color: #f4f1ea; opacity: .8; margin-top: 6px; }
 .join.painting .hint { opacity: 0; }
+.join .vote { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(12px, env(safe-area-inset-bottom)); width: calc(100% - 24px); max-width: 420px; text-align: center; font-size: 12px; line-height: 1.35; color: #f4f1ea; opacity: .8; text-decoration: underline; text-underline-offset: 2px; padding: 6px 10px; border-radius: 12px; background: rgba(21,21,31,.85); }
